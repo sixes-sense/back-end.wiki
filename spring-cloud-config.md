@@ -1,3 +1,5 @@
-#spring cloud client
+## Server
 
-## build.gradle
+## Client
+### build.gradle
+***implementation 'org.springframework.cloud:spring-cloud-starter-config'***
