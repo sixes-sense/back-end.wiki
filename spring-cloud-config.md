@@ -65,6 +65,6 @@ Spring Cloud Config Client 라이브러리는 자바, 스프링 부트와 함께
 ## Server
 
 ## Client
-**build.gradle**
+**build.gradle** <br>
 ```implementation 'org.springframework.cloud:spring-cloud-starter-config'``` <br>
 이 부분이 추가가 안되면 **Cannnot load driver class: ${example.example}** 에러가 나옴
