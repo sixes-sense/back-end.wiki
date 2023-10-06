@@ -9,7 +9,8 @@ Schema를 설정할 시, 더욱 완성도 높은 Swagger UI 문서를 만들 수
 
 ### @Parameter
 url에 사용되는 쿼리스트링에 대한 값과 설명, 예시를 정의합니다.
-<img width="701" alt="image" src="https://github.com/sixes-sense/back-end/assets/94158097/d0662fde-3d59-4985-b528-6c34347a10fe"> <br/>
+<img width="701" alt="image" src="https://github.com/sixes-sense/back-end/assets/94158097/d0662fde-3d59-4985-b528-6c34347a10fe"> 
+<br/>
 schema : 매개변수에 사용되는 유형을 정의하는 스키마입니다.
 
 참고
